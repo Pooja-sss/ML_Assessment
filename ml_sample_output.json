@@ -1,0 +1,29 @@
+{
+  "query": "I want a funnel to collect webinar signups",
+  "top_match": {
+    "input": "Looking for an automated funnel for webinar leads",
+    "score": 0.4472
+  },
+  "all_scores": [
+    {
+      "input": "Looking for an automated funnel for webinar leads",
+      "score": 0.4472
+    },
+    {
+      "input": "Need a landing page for my gym membership campaign",
+      "score": 0.0
+    },
+    {
+      "input": "Need chatbot replies for real estate inquiries",
+      "score": 0.0
+    },
+    {
+      "input": "Want to generate ad creatives for a fitness brand",
+      "score": 0.0
+    },
+    {
+      "input": "Need follow-up email automation for coaching leads",
+      "score": 0.0
+    }
+  ]
+}
